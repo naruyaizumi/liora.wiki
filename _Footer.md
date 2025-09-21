@@ -1,7 +1,7 @@
 ---
 
 <p align="center">
-  Made with 💖 by <a href="https://github.com/naruyaizumi">Naruya Izumi</a>  
+  Made with by <a href="https://github.com/naruyaizumi">Naruya Izumi</a>  
 </p>
 
 <p align="center">
@@ -19,3 +19,5 @@
 <p align="center">
   📚 <a href="https://github.com/naruyaizumi/liora/wiki">Back to Wiki Home</a>
 </p>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,100:FF4DD2&height=150&section=footer)
