@@ -8,9 +8,9 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=00C9A7&width=400&lines=Checking+Latest+Status...;Up+to+date!)](https://github.com/naruyaizumi/liora)
 
-![Version](https://img.shields.io/github/package-json/v/naruyaizumi/liora?color=brightgreen&label=Latest%20Version&logo=github)  
-![Last Commit](https://img.shields.io/github/last-commit/naruyaizumi/liora?logo=git&color=orange)  
-![Stars](https://img.shields.io/github/stars/naruyaizumi/liora?style=social)  
+[![Version](https://img.shields.io/github/package-json/v/naruyaizumi/liora?color=brightgreen&label=Latest%20Version&logo=github)](https://github.com/naruyaizumi/liora/releases)  
+[![Last Commit](https://img.shields.io/github/last-commit/naruyaizumi/liora?logo=git&color=orange)](https://github.com/naruyaizumi/liora/commits/main)  
+[![Stars](https://img.shields.io/github/stars/naruyaizumi/liora?style=social)](https://github.com/naruyaizumi/liora/stargazers)  
 
 ---
 
@@ -27,6 +27,6 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=4A90E2&width=500&lines=Find+more+resources...;Contribute+and+report+issues!)](https://github.com/naruyaizumi/liora)
 
-- 📦 [Releases](https://github.com/naruyaizumi/liora/releases)  
-- 🛠️ [Issues](https://github.com/naruyaizumi/liora/issues)  
-- 📌 [Pull Requests](https://github.com/naruyaizumi/liora/pulls)
+[![Releases](https://img.shields.io/badge/Releases-Check%20Now!-purple?style=for-the-badge&logo=github)](https://github.com/naruyaizumi/liora/releases)  
+[![Issues](https://img.shields.io/badge/Issues-Report-orange?style=for-the-badge&logo=github)](https://github.com/naruyaizumi/liora/issues)  
+[![Pull Requests](https://img.shields.io/badge/PRs-Contribute-blue?style=for-the-badge&logo=github)](https://github.com/naruyaizumi/liora/pulls)
