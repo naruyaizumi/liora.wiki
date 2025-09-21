@@ -9,15 +9,13 @@ All notable changes for version 4 releases are listed here.
 
 ### `Added`
 - Automatic **self-update system** (auto check & pull updates).
-  
+
+### `Removed`
+- _(No features removed in this patch update)._
+
 ### `Fixed`
 - Improved **MP3 handling**.
 - Fixed **PTT (Push-to-Talk / voice notes)** reliability.
-  
-### `Optimized`
-- Enhanced **engine-requirements** for smoother startup.
-- General performance improvements across the bot.
-
 ---
 
 ## Version 4.0.0 — 2025-09-19 (Major Update)
