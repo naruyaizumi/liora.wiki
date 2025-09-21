@@ -4,25 +4,6 @@
 
 ---
 
-## 🚀 Project Status  
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=00C9A7&width=400&lines=Checking+Latest+Status...;Up+to+date!)](https://github.com/naruyaizumi/liora)
-
-[![Version](https://img.shields.io/github/package-json/v/naruyaizumi/liora?color=brightgreen&label=Latest%20Version&logo=github)](https://github.com/naruyaizumi/liora/releases)  
-[![Last Commit](https://img.shields.io/github/last-commit/naruyaizumi/liora?logo=git&color=orange)](https://github.com/naruyaizumi/liora/commits/main)  
-[![Stars](https://img.shields.io/github/stars/naruyaizumi/liora?style=social)](https://github.com/naruyaizumi/liora/stargazers)  
-
----
-
-## 🔖 Changelog Archive  
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=FF4DD2&width=500&lines=Browse+all+release+notes...;Explore+past+updates!)](https://github.com/naruyaizumi/liora/wiki)
-
-- 📂 [Version 4.x](./Changelog-4.x)  
-- 📂 [Version 3.x](./Changelog-3.x)  
-
----
-
 ## 🌐 Resources  
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=4A90E2&width=500&lines=Find+more+resources...;Contribute+and+report+issues!)](https://github.com/naruyaizumi/liora)
