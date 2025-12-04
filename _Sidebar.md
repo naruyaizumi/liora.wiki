@@ -29,5 +29,3 @@
 - [GitHub Issues](https://github.com/naruyaizumi/liora/issues)
 
 ---
-
-*Last updated: $(date -u +"%Y-%m-%d")*
