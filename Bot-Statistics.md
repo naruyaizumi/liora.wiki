@@ -1,6 +1,6 @@
 # 📊 Liora Bot Statistics
 
-*Last updated: 2025-12-03 11:35 UTC*
+*Last updated: 2025-12-04 07:54 UTC*
 
 ## 🤖 Bot Information
 
@@ -15,15 +15,15 @@
 
 | Metric | Value |
 |--------|-------|
-| **Total Commits** | 326 |
-| **Contributors** | 6 |
+| **Total Commits** | 367 |
+| **Contributors** | 7 |
 | **Total Files** | 44 |
-| **Lines of Code** | 13834 |
-| **Last Commit** | 2025-12-03 18:34 UTC |
+| **Lines of Code** | 13883 |
+| **Last Commit** | 2025-12-04 14:54 UTC |
 
 ## 🔥 Recent Activity (Last 30 Days)
 
-- **Commits**: 137
+- **Commits**: 176
 - **Status**: 🟢 Active Development
 
 ## 🌟 Features
@@ -52,11 +52,12 @@ C++:        9 files
 
 ## 🏆 Top Contributors
 
-- **naruyaizumi **: 284 commits
+- **naruyaizumi **: 315 commits
 - **𝑵𝒂𝒓𝒖𝒚𝒂 𝑰𝒛𝒖𝒎𝒊**: 27 commits
-- **Shadow **: 11 commits
+- **Shadow **: 14 commits
+- **mkfs.ext4 /dev/naruyaizumi**: 5 commits
+- **dependabot[bot] **: 3 commits
 - **🩷 Liora**: 2 commits
-- **mkfs.ext4 /dev/naruyaizumi**: 1 commits
 - **Terror-Machine **: 1 commits
 
 ---
