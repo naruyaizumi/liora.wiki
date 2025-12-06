@@ -1,13 +1,13 @@
 # 📊 Liora Bot Statistics
 
-*Last updated: 2025-12-04 10:06 UTC*
+*Last updated: 2025-12-06 06:18 UTC*
 
 ## 🤖 Bot Information
 
 | Metric | Value |
 |--------|-------|
-| **Latest Version** | v8.1.0 |
-| **Total Releases** | 15 |
+| **Latest Version** | v8.1.1 |
+| **Total Releases** | 16 |
 | **License** | Apache-2.0 |
 | **Platform** | WhatsApp (Baileys) |
 
@@ -15,15 +15,15 @@
 
 | Metric | Value |
 |--------|-------|
-| **Total Commits** | 384 |
+| **Total Commits** | 411 |
 | **Contributors** | 8 |
-| **Total Files** | 44 |
-| **Lines of Code** | 13711 |
-| **Last Commit** | 2025-12-04 10:06 UTC |
+| **Total Files** | 45 |
+| **Lines of Code** | 13920 |
+| **Last Commit** | 2025-12-06 06:18 UTC |
 
 ## 🔥 Recent Activity (Last 30 Days)
 
-- **Commits**: 193
+- **Commits**: 213
 - **Status**: 🟢 Active Development
 
 ## 🌟 Features
@@ -45,17 +45,17 @@
 ## 📊 Language Distribution
 
 ```
-JavaScript: 34 files
+JavaScript: 35 files
 Rust:       4 files
 C++:        9 files
 ```
 
 ## 🏆 Top Contributors
 
-- **naruyaizumi **: 328 commits
+- **naruyaizumi **: 354 commits
 - **𝑵𝒂𝒓𝒖𝒚𝒂 𝑰𝒛𝒖𝒎𝒊**: 27 commits
 - **Shadow **: 14 commits
-- **mkfs.ext4 /dev/naruyaizumi**: 7 commits
+- **mkfs.ext4 /dev/naruyaizumi**: 8 commits
 - **dependabot[bot] **: 3 commits
 - **🩷 Liora**: 2 commits
 - **github-actions[bot] **: 2 commits
